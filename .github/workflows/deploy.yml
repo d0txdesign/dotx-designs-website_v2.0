@@ -48,4 +48,4 @@ jobs:
         with:
           context: .
           push: true
-          tags: dotx-design_v2.0/dotx-design:latest
+          tags: dotxdesign/dotx-design:latest
